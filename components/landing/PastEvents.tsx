@@ -92,7 +92,6 @@ export default function PastEvents() {
           {/* Row 2: small left + wide right (spans 2 cols) */}
           <motion.div
             key={photos[3].id}
-            variants={itemVariants}
               initial={{ rotate: photos[3].rotate }}  // ← add this
             whileHover={{ scale: 1.03, rotate: 0, transition: { duration: 0.2 } }}
             
