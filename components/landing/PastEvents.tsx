@@ -69,7 +69,6 @@ export default function PastEvents() {
           {[photos[0], photos[1], photos[2]].map((photo) => (
             <motion.div
               key={photo.id}
-              variants={itemVariants}
                 initial={{ rotate: photo.rotate }}  // ← add this
 
               whileHover={{ scale: 1.03, rotate: 0, transition: { duration: 0.2 } }}
@@ -112,7 +111,6 @@ export default function PastEvents() {
 
           <motion.div
             key={photos[4].id}
-            variants={itemVariants}
             initial={{ rotate: photos[4].rotate }}  // ← add this
             whileHover={{ scale: 1.02, rotate: 0, transition: { duration: 0.2 } }}
             className="relative col-span-2 overflow-hidden rounded-xl shadow-md cursor-pointer group"
@@ -133,7 +131,6 @@ export default function PastEvents() {
           {/* Row 3: wide left (spans 2 cols) + small right */}
           <motion.div
             key={photos[5].id}
-            variants={itemVariants}
             whileHover={{ scale: 1.02, rotate: 0, transition: { duration: 0.2 } }}
             className="relative col-span-2 overflow-hidden rounded-xl shadow-md cursor-pointer group"
             style={{
@@ -152,7 +149,6 @@ export default function PastEvents() {
 
           <motion.div
             key={photos[6].id}
-            variants={itemVariants}
             whileHover={{ scale: 1.03, rotate: 0, transition: { duration: 0.2 } }}
             className="relative overflow-hidden rounded-xl shadow-md cursor-pointer group"
             style={{
