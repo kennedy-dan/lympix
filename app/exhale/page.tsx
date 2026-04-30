@@ -391,7 +391,45 @@ function EventDetailsModal({ onClose }: { onClose: () => void }) {
                   </button>
                 </div>
               </div>
+              
             </div>
+            {/* About This Event */}
+<div className="px-6 pb-5 border-t border-gray-100 pt-5">
+  <h2 className="text-lg font-bold text-gray-900 mb-3">About This Event</h2>
+  <p className="text-sm text-gray-600 md:w-[50%] leading-relaxed">
+    A one-day off-site wellness experience for employees, hosted by Lympics and a licensed
+    therapist. The event blends mental health education, guided group sessions, light physical
+    wellness activity, and community; positioned as a benefit employers offer their teams —
+    not a &ldquo;therapy session.&rdquo;
+  </p>
+</div>
+
+{/* Games & Activities */}
+<div className="px-6 pb-5 border-t border-gray-100 pt-5">
+  <h2 className="text-lg font-bold text-gray-900 mb-3">Games &amp; Activities</h2>
+  <div className="flex flex-wrap gap-2">
+    {["Therapist", "Journaling", "Networking", "Breathe work"].map((tag) => (
+      <span
+        key={tag}
+        className="text-xs font-medium px-4 py-2 rounded-full border border-gray-200 text-gray-600 bg-white"
+      >
+        {tag}
+      </span>
+    ))}
+  </div>
+</div>
+
+{/* Location */}
+<div className="px-6 pb-8 border-t border-gray-100 pt-5">
+  <h2 className="text-lg font-bold text-gray-900 mb-3">Location</h2>
+  <div className="flex items-center gap-2 text-sm text-gray-600">
+    <svg className="w-4 h-4 flex-shrink-0 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" strokeWidth="1.8" />
+      <circle cx="12" cy="9" r="2.5" strokeWidth="1.8" />
+    </svg>
+    <span>Ikoyi Polo Club, Lagos, Nigeria</span>
+  </div>
+</div>
           </div>
         </div>
       </div>
